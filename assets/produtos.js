@@ -186,6 +186,8 @@ window.PRODUTOS = [
       { loja: "play", url: null },
       { loja: "amazon", url: "https://www.amazon.com/dp/B0HNNXC4JG", nota: { pt: "Fire TV e tablet Fire", en: "Fire TV and Fire tablet" } },
       { loja: "testflight", url: "https://testflight.apple.com/join/vhrP1E9j", nota: { pt: "iPhone, beta aberto", en: "iPhone, open beta" } },
+      { loja: "msstore", url: "https://apps.microsoft.com/detail/9N4QCW9D95JV", nota: { pt: "Windows 10 e 11", en: "Windows 10 and 11" } },
+      { loja: "snap", url: "https://snapcraft.io/libertyx-player", nota: { pt: "Ubuntu e outros Linux", en: "Ubuntu and other Linux" } },
     ],
     telegram: `${BOT}?start=player`,
     instalarTv: true,
@@ -477,6 +479,8 @@ window.PRODUTOS = [
       },
     },
     lojas: [
+      { loja: "msstore", url: null, nota: { pt: "Windows 10 e 11", en: "Windows 10 and 11" } },
+      { loja: "snap", url: null, nota: { pt: "Ubuntu e outros Linux", en: "Ubuntu and other Linux" } },
       { loja: "cartao", url: null, nota: { pt: "Premium com cartão", en: "Premium by card" } },
     ],
     telegram: `${BOT}?start=partition`,
