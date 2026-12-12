@@ -41,6 +41,8 @@
       abrirLoja: "Abrir a loja",
       canalPlay: ["Google Play", "Para celular e Google TV. O Pro é comprado dentro do app, pela cobrança da Play.",
         ["Cartão, saldo Google e o que a Play aceitar", "7 dias com tudo liberado", "Atualiza sozinho pela loja"]],
+      canalApple: ["App Store", "Para iPhone e iPad. O Pro é comprado dentro do app, pela conta Apple.",
+        ["Cartão, saldo Apple e o que a App Store aceitar", "7 dias com tudo liberado", "Compartilhado entre iPhone e iPad"]],
       canalAmazon: ["Amazon Appstore", "Para o Fire TV. O Pro é comprado dentro do app, pela conta Amazon.",
         ["Cobrança da Amazon, sem cadastro extra", "7 dias com tudo liberado", "Fire TV Stick, Cube e TVs Fire"]],
       notaCompra: "<b>A compra fica onde foi feita.</b> A Play não enxerga o que foi pago na Amazon, e a chave do Telegram vale no APK baixado daqui e no Partition — as lojas não permitem outro meio de pagamento dentro delas.",
@@ -101,6 +103,8 @@
       abrirLoja: "Open the store",
       canalPlay: ["Google Play", "For phones and Google TV. Pro is bought inside the app, through Google Play billing.",
         ["Card, Google balance and anything Play accepts", "7-day free trial", "Updates automatically from the store"]],
+      canalApple: ["App Store", "For iPhone and iPad. Pro is bought inside the app, with your Apple Account.",
+        ["Card, Apple balance and anything the App Store accepts", "7-day free trial", "Shared between iPhone and iPad"]],
       canalAmazon: ["Amazon Appstore", "For Fire TV. Pro is bought inside the app, with your Amazon account.",
         ["Amazon billing, no extra sign-up", "7-day free trial", "Fire TV Stick, Cube and Fire TVs"]],
       notaCompra: "<b>Purchases stay where they were made.</b> Google Play can't see what was paid on Amazon, and the Telegram key works in the APK downloaded here and in Partition — the stores don't allow other payment methods inside them.",
@@ -343,6 +347,7 @@
       <p class="lead">${L.comprarTexto}</p>
       <div class="canais">
         ${canal("telegram", L.canalTg, true, `<a class="botao botao-ouro" href="${LOJA.bot}" ${externo}>${ic("telegram")} ${L.abrirLoja}</a>`)}
+        ${canal("apple", L.canalApple, true, `<a class="botao botao-ouro" href="https://apps.apple.com/app/id6826934911" ${externo}>${ic("apple")} ${L.abrirLoja}</a>`)}
         ${canal("play", L.canalPlay, false)}
         ${canal("amazon", L.canalAmazon, false)}
       </div>

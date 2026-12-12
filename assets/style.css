@@ -231,7 +231,7 @@ button { font: inherit; color: inherit; }
 .pacote-preco p { margin: 8px 0 20px; color: var(--texto-3); font-size: 14px; }
 
 /* ---------- como comprar ---------- */
-.canais { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 40px; }
+.canais { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 40px; }
 .canal { padding: 26px; display: flex; flex-direction: column; gap: 12px; }
 .canal-cabeca { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .canal-icone { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: rgba(251, 197, 1, .1); color: var(--ouro); border: 1px solid rgba(251, 197, 1, .2); }
@@ -455,7 +455,7 @@ a.loja:hover { border-color: var(--borda-ouro); background: rgba(255, 255, 255, 
   .orbita { width: min(70%, 340px); order: -1; }
   .prod-tela { transform: none; }
   .vitrine, .canais, .recursos { grid-template-columns: 1fr 1fr; }
-  .vitrine .cartao:last-child, .canais .canal:last-child { grid-column: 1 / -1; }
+  .vitrine .cartao:last-child { grid-column: 1 / -1; }
   .sobre { grid-template-columns: 1fr; }
   .sobre p:first-child { grid-row: auto; }
   .instalar { grid-template-columns: 1fr; }
