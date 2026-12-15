@@ -28,8 +28,8 @@ window.PRODUTOS = [
     icone: "img/icone-player.png",
     slogan: { pt: "Sua mídia. Sua liberdade.", en: "Your media. Your freedom." },
     resumo: {
-      pt: "Player de vídeo no espírito do MX Player: abre qualquer formato, rola quadro a quadro e toca direto do servidor de casa — sem anúncio, sem conta.",
-      en: "A video player in the spirit of MX Player: opens any format, scrubs frame by frame and plays straight from your home server — no ads, no account.",
+      pt: "Player de vídeo no espírito do MX Player: abre qualquer formato, rola quadro a quadro, toca direto do servidor de casa e tem TV ao vivo por IPTV — sem anúncio, sem conta.",
+      en: "A video player in the spirit of MX Player: opens any format, scrubs frame by frame, plays straight from your home server and has live TV over IPTV — no ads, no account.",
     },
     plataformas: ["Android", "iPhone", "iPad", "Google TV", "Fire TV", "Windows", "Linux"],
     destaque: { pt: "img/player-celular-player.webp", en: "img/player-celular-player-en.webp" },
@@ -39,12 +39,16 @@ window.PRODUTOS = [
       pt: [
         "Abre qualquer vídeo e rola quadro a quadro, liso, debaixo do dedo.",
         "Toca direto do PC, do NAS, do Jellyfin, do Emby e do Nextcloud, sem baixar antes.",
+        "TV ao vivo, filmes e séries por IPTV (Xtream e M3U), com guia de programação e favoritos.",
         "Um app só para celular, TV, Windows e Linux, com a mesma chave Pro em todos.",
+        "Em português, inglês e espanhol — e em japonês no iPhone e no computador.",
       ],
       en: [
         "Opens any video and scrubs frame by frame, smoothly, right under your finger.",
         "Plays straight from your PC, NAS, Jellyfin, Emby and Nextcloud, without downloading first.",
+        "Live TV, movies and series over IPTV (Xtream and M3U), with a TV guide and favorites.",
         "One app for phone, TV, Windows and Linux, with the same Pro key on all of them.",
+        "In English, Portuguese and Spanish — and in Japanese on iPhone and desktop.",
       ],
     },
     galeria: [
